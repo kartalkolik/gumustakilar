@@ -1,0 +1,6 @@
+{
+  "name": "Gümüş Takılar",
+  "description": "925 ayar el işçiliği gümüş ve altın vermeil tasarım takı koleksiyonu — gümüstakilar.com",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

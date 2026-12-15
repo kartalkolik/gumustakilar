@@ -1,3 +1,4 @@
+import heroEditorialImg from '../assets/images/hero_osh_editorial_1797362721455.jpg';
 import {TRANSLATIONS} from '../i18n/translations';
 import {LanguageCode, ThemeId} from '../types/jewelry';
 import {ThemeLanguageControls} from './ThemeLanguageControls';
@@ -68,7 +69,7 @@ export function Hero({
 
         <div className="relative min-h-[340px] bg-[var(--bg-surface)] lg:col-span-7 lg:min-h-[600px]">
           <img
-            src="/src/assets/images/hero_osh_editorial_1797362721455.jpg"
+            src={heroEditorialImg}
             alt={t.imageAlt}
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center lg:absolute lg:inset-0"

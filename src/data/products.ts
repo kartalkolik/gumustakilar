@@ -1,3 +1,8 @@
+import heroEditorialImg from '../assets/images/hero_osh_editorial_1797362721455.jpg';
+import boucleEarSetImg from '../assets/images/product_boucle_ear_set_1797362721163.jpg';
+import nakedCrystalsImg from '../assets/images/product_naked_crystals_1797362721650.jpg';
+import perlumsNecklaceImg from '../assets/images/product_perlum_necklace_1797362722804.jpg';
+import rippedChainImg from '../assets/images/product_ripped_chain_1797362721717.jpg';
 import {CategoryId, CollectionId, CurrencyCode, Product} from '../types/jewelry';
 
 export const COLLECTION_TABS: {id: CollectionId; label: string}[] = [
@@ -46,7 +51,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Küpe & Ear Cuff Seti',
     priceTrySilver: 15650,
     priceTryVermeil: 17150,
-    image: '/src/assets/images/product_boucle_ear_set_1797362721163.jpg',
+    image: boucleEarSetImg,
     shortNote: 'El örgüsü ear cuff ve yalın halka küpe ikilisi',
     description:
       'İstanbul atölyemizde tel örme tekniğiyle tek tek şekillendirilen Boucle Ear Set, kulağın doğal kıvrımına oturan deliksiz bir ear cuff ve dengeli bir halka küpeden oluşur. Asimetrik kullanımıyla abartısız, heykelsi bir ifade sunar.',
@@ -65,7 +70,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Sallantılı Küpe',
     priceTrySilver: 17150,
     priceTryVermeil: 18950,
-    image: '/src/assets/images/product_naked_crystals_1797362721650.jpg',
+    image: nakedCrystalsImg,
     shortNote: 'İşlenmemiş doğal kuvars prizmalı 925 gümüş çubuk küpe',
     description:
       'Doğal kristal formlarının kesilmemiş ham dokusunu ince 925 ayar gümüş çubuklarla buluşturan Naked Crystals Küpe, ışığı her açıdan doğal biçimde kırar. Nikel içermez ve hipoalerjeniktir.',
@@ -84,7 +89,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Zincir Bileklik',
     priceTrySilver: 16790,
     priceTryVermeil: 17890,
-    image: '/src/assets/images/product_ripped_chain_1797362721717.jpg',
+    image: rippedChainImg,
     shortNote: 'Keskin yüzeyli el yapımı kalın baklalı 925 gümüş bileklik',
     description:
       'Endüstriyel zincir formlarının parçalanıp yeniden kurgulanmasından doğan Ripped-Chain Bileklik, masif 925 ayar gümüş baklaları ve özel kilit mekanizmasıyla bilekte güçlü bir mimari duruş sergiler.',
@@ -102,7 +107,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'İncili Kolye',
     priceTrySilver: 14200,
     priceTryVermeil: 15800,
-    image: '/src/assets/images/product_perlum_necklace_1797362722804.jpg',
+    image: perlumsNecklaceImg,
     shortNote: 'Asimetrik dizilimli tatlı su barok incileri ve ince zincir',
     description:
       'Klasik inci dizilimini tersyüz eden Perlum Kolye, her biri benzersiz forma sahip doğal barok tatlı su incilerini zarif bir 925 ayar gümüş zincir boyunca dengesiz aralıklarla taşır.',
@@ -120,7 +125,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Küpe & Ear Cuff Seti',
     priceTrySilver: 29500,
     priceTryVermeil: 31800,
-    image: '/src/assets/images/hero_osh_editorial_1797362721455.jpg',
+    image: heroEditorialImg,
     shortNote: 'Kulağı saran akışkan düğüm formlu gümüş kulak heykeli',
     description:
       'Tek parça akışkan gümüşün kulak anatomisine göre elle dövülmesiyle ortaya çıkan Node Ear Set, delik gerektirmeyen ergonomik kavrayışı sayesinde gün boyu konforla taşınır.',

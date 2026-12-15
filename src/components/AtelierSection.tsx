@@ -1,3 +1,4 @@
+import atelierImg from '../assets/images/atelier_craftsmanship_1797362725083.jpg';
 import {TRANSLATIONS} from '../i18n/translations';
 import {LanguageCode} from '../types/jewelry';
 
@@ -16,7 +17,7 @@ export function AtelierSection({language}: AtelierSectionProps) {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-stretch lg:grid-cols-12">
         <div className="relative min-h-[320px] bg-[var(--bg-surface)] lg:col-span-6 lg:min-h-[500px]">
           <img
-            src="/src/assets/images/atelier_craftsmanship_1797362725083.jpg"
+            src={atelierImg}
             alt={t.imageAlt}
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover lg:absolute lg:inset-0"
